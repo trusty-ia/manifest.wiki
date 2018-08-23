@@ -25,6 +25,7 @@ The source code is managed with same repo tool chain as Google AOSP (Android Ope
 `repo init -u https://github.com/trusty-ia/manifest`
 
 or you can specify the branch:
+
 `repo init -u https://github.com/trusty-ia/manifest -b omr1`
 
 ### Sync Code
