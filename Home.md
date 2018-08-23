@@ -1,6 +1,11 @@
 ## Currently supported platform under validations:
 
-Atom: Intel Joule 570x
+Atom:
+Intel Joule 570x
+APL-NUC [NUC6CAYH]
+
+Core:
+KBL-NUC [NUC7i5BNH-IDD]
 
 More open platforms are being added.
 
@@ -19,8 +24,11 @@ The source code is managed with same repo tool chain as Google AOSP (Android Ope
 
 `repo init -u https://github.com/trusty-ia/manifest`
 
+or you can specify the branch:
+`repo init -u https://github.com/trusty-ia/manifest -b omr1`
+
 ### Sync Code
-`repo sync`
+`repo sync -j5`
 
 ## Building the image
 `make`
@@ -35,6 +43,10 @@ out/ikgt is the home folder for hypervisor and out/trusty is the home folder for
 
 ## Flashing
 Currently trusty bundle (ikgt hypervisor and trusty os) requires the integration with Android to make it functional. It is in plan to provide a reference AOSP code base with Trusty support based on [Android IA](https://github.com/android-ia/manifest/wiki#downloading-the-source-code). 
+
+## Android support
+Trusty-IA support Android for x86 in Celadon project.
+https://github.com/projectceladon/manifest/wiki
 
 ## Subscription
 https://lists.01.org/mailman/listinfo/trusty-ia
