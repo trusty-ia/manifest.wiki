@@ -43,7 +43,7 @@ You will find the built binaries in out folder.
 out/ikgt is the home folder for hypervisor and out/trusty is the home folder for trusty os.
 
 ## Flashing
-Currently trusty bundle (ikgt hypervisor and trusty os) requires the integration with Android to make it functional. A  reference AOSP code base with Trusty support is available based on [Android IA](https://github.com/android-ia/manifest/wiki#downloading-the-source-code). 
+Currently trusty bundle (ikgt hypervisor and trusty os) requires the integration with Android to make it functional. A  reference AOSP code base with Trusty support is available based on Intel open source Android project [Celadon](https://github.com/projectceladon/manifest/wiki). 
 
 ## Android support
 Trusty-IA supports Android for x86 in Celadon project.
