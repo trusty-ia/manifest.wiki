@@ -1,11 +1,11 @@
 ## Currently supported platform under validations:
 
 Atom:
-Intel Joule 570x
-APL-NUC [NUC6CAYH]
+* Intel Joule 570x
+* APL-NUC [NUC6CAYH]
 
 Core:
-KBL-NUC [NUC7i5BNH-IDD]
+* KBL-NUC [NUC7i5BNH-IDD]
 
 More open platforms are being added.
 
